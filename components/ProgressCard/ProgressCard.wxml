@@ -1,0 +1,28 @@
+<view class="card progress-card">
+  <text class="title">生命进度</text>
+  <view class="ring-wrapper">
+    <svg viewBox="0 0 220 220" class="ring-svg">
+      <circle cx="110" cy="110" r="100" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="16"/>
+      <circle cx="110" cy="110" r="100" fill="none" stroke="#ffffff" stroke-width="16"
+        stroke-dasharray="{{circumference}}" stroke-dashoffset="{{dashOffset}}"
+        stroke-linecap="round" transform="rotate(-90 110 110)"/>
+    </svg>
+    <view class="percentage">
+      <text class="value">{{data.percentage}}</text>
+      <text class="symbol">%</text>
+    </view>
+  </view>
+  <view class="progress-bar-wrapper">
+    <view class="progress-bar">
+      <view class="progress-fill" style="width: {{data.percentage}}%"></view>
+    </view>
+  </view>
+  <view class="legend">
+    <view class="item">
+      <text class="passed">{{data.passedDays}} 天</text>
+    </view>
+    <view class="item">
+      <text class="remaining">{{data.remainingDays}} 天</text>
+    </view>
+  </view>
+</view>

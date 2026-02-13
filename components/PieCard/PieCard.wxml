@@ -1,0 +1,20 @@
+<view class="card pie-card">
+  <text class="title">生命占比</text>
+  <view class="pie-wrapper">
+    <canvas type="2d" id="pieCanvas" class="pie-canvas"></canvas>
+    <view class="pie-center">
+      <text class="center-value">{{data.passedDays}}</text>
+      <text class="center-label">天</text>
+    </view>
+  </view>
+  <view class="stats">
+    <view class="stat passed">
+      <text class="value">{{data.percentage}}%</text>
+      <text class="label">已度过</text>
+    </view>
+    <view class="stat remaining">
+      <text class="value">{{remainingPercent}}%</text>
+      <text class="label">剩余</text>
+    </view>
+  </view>
+</view>

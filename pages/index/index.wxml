@@ -1,0 +1,15 @@
+<view class="page index">
+  <view class="bg-dynamic"/>
+
+  <view class="content">
+    <view class="age-section">
+      <text class="age-number">{{age}}</text>
+      <text class="age-unit">岁</text>
+      <slider class="age-slider" min="0" max="120" value="{{age}}" activeColor="#ffffff" backgroundColor="rgba(255,255,255,0.3)" block-color="#ffffff" block-size="28" bindchanging="onAgeChange" bindchange="onAgeChangeEnd"/>
+    </view>
+
+    <view class="btn-start" bindtap="start">
+      开始体验
+    </view>
+  </view>
+</view>

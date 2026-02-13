@@ -1,0 +1,43 @@
+<view class="page display">
+  <view class="bg-dynamic"/>
+
+  <view class="stats-bar" style="padding-top: {{navHeight}}px">
+    <view class="stat passed">
+      <text class="value">{{animatedPassed}}</text>
+      <text class="label">已度过</text>
+    </view>
+    <view class="stat remaining">
+      <text class="value">{{animatedRemaining}}</text>
+      <text class="label">剩余</text>
+    </view>
+    <view class="stat progress">
+      <text class="value">{{lifeData.percentage}}%</text>
+      <text class="label">进度</text>
+    </view>
+  </view>
+
+  <swiper class="card-swiper" circular="false" previous-margin="50rpx" next-margin="50rpx" bindchange="onSlideChange">
+    <swiper-item>
+      <countdown-card data="{{lifeData}}" class="card {{currentIndex === 0 ? 'active' : ''}}"/>
+    </swiper-item>
+    <swiper-item>
+      <progress-card data="{{lifeData}}" class="card {{currentIndex === 1 ? 'active' : ''}}"/>
+    </swiper-item>
+    <swiper-item>
+      <grid-card data="{{lifeData}}" class="card {{currentIndex === 2 ? 'active' : ''}}"/>
+    </swiper-item>
+    <swiper-item>
+      <pie-card data="{{lifeData}}" class="card {{currentIndex === 3 ? 'active' : ''}}"/>
+    </swiper-item>
+  </swiper>
+
+  <view class="footer">
+    <view class="indicators">
+      <view class="dot {{currentIndex === 0 ? 'active' : ''}}" data-index="0" bindtap="goToSlide"/>
+      <view class="dot {{currentIndex === 1 ? 'active' : ''}}" data-index="1" bindtap="goToSlide"/>
+      <view class="dot {{currentIndex === 2 ? 'active' : ''}}" data-index="2" bindtap="goToSlide"/>
+      <view class="dot {{currentIndex === 3 ? 'active' : ''}}" data-index="3" bindtap="goToSlide"/>
+    </view>
+    <text class="inspiration">{{inspirations[currentIndex]}}</text>
+  </view>
+</view>

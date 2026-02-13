@@ -1,0 +1,75 @@
+.page {
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+}
+
+.bg-dynamic {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(-45deg, #667eea, #764ba2, #f093fb, #ff6b6b);
+  background-size: 400% 400%;
+  animation: gradientFlow 15s ease infinite;
+}
+
+@keyframes gradientFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.age-section {
+  text-align: center;
+  margin-bottom: 120rpx;
+}
+
+.age-number {
+  font-size: 200rpx;
+  font-weight: 200;
+  color: #ffffff;
+  line-height: 1;
+  text-shadow: 0 8rpx 32rpx rgba(0, 0, 0, 0.1);
+}
+
+.age-unit {
+  font-size: 56rpx;
+  color: rgba(255, 255, 255, 0.8);
+  margin-left: 10rpx;
+}
+
+.age-slider {
+  width: 550rpx;
+  margin: 80rpx auto 0;
+}
+
+.age-slider .uni-slider-thumb {
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.2);
+}
+
+.btn-start {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(30rpx);
+  border: 2rpx solid rgba(255, 255, 255, 0.4);
+  color: #ffffff;
+  border-radius: 60rpx;
+  padding: 28rpx 100rpx;
+  font-size: 36rpx;
+  font-weight: 500;
+  letter-spacing: 8rpx;
+  transition: all 0.3s ease;
+}
+
+.btn-start:active {
+  transform: scale(0.95);
+  background: rgba(255, 255, 255, 0.35);
+}

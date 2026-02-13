@@ -1,0 +1,60 @@
+.card {
+  padding: 60rpx 40rpx;
+  height: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.title {
+  font-size: 40rpx;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 60rpx;
+  letter-spacing: 4rpx;
+}
+
+.countdown-display {
+  text-align: center;
+  margin-bottom: 60rpx;
+}
+
+.big-number {
+  font-size: 200rpx;
+  font-weight: 200;
+  color: #ffffff;
+  line-height: 1;
+}
+
+.unit {
+  font-size: 48rpx;
+  color: rgba(255, 255, 255, 0.8);
+  margin-left: 16rpx;
+}
+
+.breakdown {
+  display: flex;
+  gap: 40rpx;
+}
+
+.item {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 24rpx 32rpx;
+  border-radius: 20rpx;
+}
+
+.item .value {
+  font-size: 56rpx;
+  font-weight: 600;
+  color: #ffffff;
+  display: block;
+}
+
+.item .label {
+  font-size: 24rpx;
+  color: rgba(255, 255, 255, 0.6);
+  margin-top: 8rpx;
+}

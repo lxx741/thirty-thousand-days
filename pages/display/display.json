@@ -1,0 +1,10 @@
+{
+  "navigationStyle": "custom",
+  "navigationBarTitleText": "生命进度",
+  "usingComponents": {
+    "countdown-card": "/components/CountdownCard/CountdownCard",
+    "progress-card": "/components/ProgressCard/ProgressCard",
+    "grid-card": "/components/GridCard/GridCard",
+    "pie-card": "/components/PieCard/PieCard"
+  }
+}

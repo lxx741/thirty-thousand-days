@@ -1,0 +1,6 @@
+<view class="card grid-card">
+  <text class="title">生命方格</text>
+  <scroll-view scroll-y class="grid-scroll">
+    <canvas type="2d" id="gridCanvas" class="grid-canvas" style="width: {{canvasStyleWidth}}; height: {{canvasStyleHeight}};"/>
+  </scroll-view>
+</view>

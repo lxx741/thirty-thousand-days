@@ -1,8 +1,6 @@
 # uni-app
 uni_modules/
 unpackage/
-components/
-pages/
 static/
 App.vue
 main.js
